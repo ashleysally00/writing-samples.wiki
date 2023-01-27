@@ -1,14 +1,14 @@
 # Table of Contents
-1. [My Topic Title](#this-is-a-place-to-link-to)
-2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+1. [My Topic Title](#this-is-a-title-for-a-place-to-link-to)
+2. [My topic subtitle](#this-is-a-title-for-another-place-to-link-to)
 
 # Heading 1
 
 Here is my text. 
 
-## This is a place to link to
+## This is a title for a place to link to
 
-### This is a long title for a place to link to
+### This is a title for another place to link to
 
 Welcome to the writing-samples wiki!
 
