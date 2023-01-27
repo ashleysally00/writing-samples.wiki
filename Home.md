@@ -18,6 +18,8 @@ Welcome to the writing-samples wiki!
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+[[https://github.com/ashleysally00/writing-samples/blob/main/giraffesmallbyashley.png]]
+
 [ashleysally00@gmail.com](mailto:ashleysally00@gmail.com)
 
 
