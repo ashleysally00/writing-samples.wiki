@@ -20,10 +20,9 @@ Welcome to the writing-samples wiki!
 
 
 
+<a href="https://github.com/ashleysally00/writing-samples/blob/main/6MainPrinciplesof%20Technical%20Writing.png">
+<img src="https://github.com/ashleysally00/writing-samples/blob/main/6MainPrinciplesof%20Technical%20Writing.png" width=300 >
 
-
-
-[[https://github.com/ashleysally00/writing-samples/blob/main/6MainPrinciplesof%20Technical%20Writing.png]]
 
 [![take a bow gif by Ashley Rice](https://img.youtube.com/vi/tM36geoDwG4/sddefault.jpg)](https://www.youtube.com/watch?v=tM36geoDwG4 "Video Title")
 
