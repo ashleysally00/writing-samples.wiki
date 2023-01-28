@@ -19,6 +19,9 @@ Welcome to the writing-samples wiki!
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
+[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+
+
 [[https://github.com/ashleysally00/writing-samples/blob/main/giraffesmallbyashley.png|alt=giraffedrawing]]
 
 
