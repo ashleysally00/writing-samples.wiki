@@ -19,12 +19,11 @@ Welcome to the writing-samples wiki!
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
 
 
-[[https://github.com/ashleysally00/writing-samples/blob/main/giraffesmallbyashley.png|alt=giraffedrawing]]
 
 
+[[https://github.com/ashleysally00/writing-samples/blob/main/6MainPrinciplesof%20Technical%20Writing.png]]
 
 [![take a bow gif by Ashley Rice](https://img.youtube.com/vi/tM36geoDwG4/sddefault.jpg)](https://www.youtube.com/watch?v=tM36geoDwG4 "Video Title")
 
